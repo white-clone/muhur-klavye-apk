@@ -1,6 +1,6 @@
 {
-    "kod":  11,
-    "ad":  "1.0.10",
-    "apk":  "https://github.com/white-clone/muhur-klavye-apk/releases/download/v1.0.10/Muhur-1.0.10.apk",
-    "notlar":  "Uygulama içinden güncelleme, \"mi\" ayırma, özel isimlerde büyük harf, emoji önerisi, önceki kelimeye göre tahmin, kırmızı çizgiyi kaldırma, silinen harf düzeltmesi."
+    "kod":  12,
+    "ad":  "1.0.11",
+    "apk":  "https://github.com/white-clone/muhur-klavye-apk/releases/download/v1.0.11/Muhur-1.0.11.apk",
+    "notlar":  "Boşluğu atlanmış kelimeleri ayırır (bubir → bu bir), fazladan çift harfi düzeltir (ille → ile), \u0027Ay ay\u0027 büyük harf hatası giderildi. Tek silme eski haline döndürür."
 }
